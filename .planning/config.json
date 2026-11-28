@@ -1,0 +1,12 @@
+{
+  "project_name": "OAK TREE Oil",
+  "version": "1.0.0",
+  "currency": "INR",
+  "mode": "e-commerce-client-demo",
+  "tech_stack": {
+    "framework": "React + TypeScript + Vite",
+    "styling": "Tailwind CSS",
+    "icons": "lucide-react",
+    "state": "React Context + localStorage persistent mock DB"
+  }
+}

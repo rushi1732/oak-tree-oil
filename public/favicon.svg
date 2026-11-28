@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="20" fill="#1B4332"/>
+  <!-- Stylized Oak Leaf with Golden Oil Drop -->
+  <path d="M50 15 C38 25 32 40 38 52 C42 60 48 64 50 78 C52 64 58 60 62 52 C68 40 62 25 50 15 Z" fill="#D97706"/>
+  <path d="M50 24 C43 32 38 42 42 50 C45 56 48 60 50 70 C52 60 55 56 58 50 C62 42 57 32 50 24 Z" fill="#FBBF24"/>
+  <circle cx="50" cy="50" r="4" fill="#1B4332"/>
+  <path d="M50 78 L50 88" stroke="#FDE68A" stroke-width="3" stroke-linecap="round"/>
+</svg>
